@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vakildesk-dev",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd D:\\cloude_os\\vakildeskWebApp && npm run dev"],
+      "port": 3031
+    }
+  ]
+}
